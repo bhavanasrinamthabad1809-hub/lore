@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>doraemon photo booth</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="booth.css">
+</head>
+<body>
+  <h1>say cheese with doraemon!</h1>
+
+  <div class="digicam">
+    <div class="screen">
+      <video id="cam" autoplay playsinline muted></video>
+      <img id="dora" src="round2.png" alt="doraemon">
+      <span class="osd tl">▶ 48M</span>
+      <span class="osd tr" id="stamp"></span>
+      <span class="osd bl">MENU</span>
+      <div class="flash" id="flash"></div>
+    </div>
+
+    <div class="buttons">
+      <button class="cam-btn" onclick="startCamera()">ON</button>
+      <button class="cam-btn shutter" onclick="takePhoto()">📷</button>
+    </div>
+  </div>
+
+  <div class="result" id="result">
+    <canvas id="photo"></canvas><br>
+    <a class="pill" id="download" download="me-with-doraemon.png">download photo</a>
+  </div>
+
+  <a class="pill" href="index.html">← back</a>
+
+  <script src="booth.js"></script>
+</body>
+</html>
