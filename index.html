@@ -33,16 +33,60 @@
           <div class="flags">
             <label class="flag">
               <input type="checkbox" id="flag-important" checked>
-              <span>Important</span>
+              <span>important</span>
             </label>
           </div>
-          <button type="submit">Add task</button>
+          <button type="submit"Add task ></button>
       </form>
-      <p class="hint">Shortcut: end your task with <kbd>!</kbd> for urgent or <kbd>*</kbd> for important</p>
+      <p class="hint"Shortcut: end your task with ></p><kbd>!</kbd> for urgent or <kbd>*</kbd> for important</p>
     </section>
+
+  </section class="focus" aria-labelledly="focus-heading">
+  <h2 id="focus-heading"> Focus on these first </h2>
+  <ol id="focus-list"></ol>
+  <p id="focus-empty"class="emppty" hidden>Nothing urgent and important right now. pick something from schedule.</p>
+  </section>
+
+  <section class="matrix" aria-label="Task priority matrix">
+    <article class="quadrant" data-quadrant="do-first">
+      <header>
+        <h2>Do first</h2>
+        <p> Urgent and important </p>
+        <span class="count" id="count-do-first">0</span>
+      </header>
+      <ul id="list-do-first" class="task-list"></ul>
+    </article>
+
+
+    <article class="quadrant" data-quadrant="schedule">
+      <header>
+        <h2>Schedule</h2>
+        <p>important, not urgent</p>
+        <span class="count" id="count-schedule">0</span>
+      </header>
+      <ul id="list-schedule" class="task-list"></ul>
+    </article>
+  </section>
+   
+
+  <article class="quadrant" data-quadrant="quick">
+    <header>
+      <h2> Get it over with </h2>
+      <p>Urgent, not important </p>
+      <span class="count" id="count-quick">0</span>
+    </header>
+    <ul id="list-quick", class="task-list"></ul>
+  </article>
+
+
 
   </main>
 
   <script src="index.js" ></script>
 </body>
 </html>
+
+
+
+
+
